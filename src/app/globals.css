@@ -24,3 +24,9 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.cool {
+  border-radius: 2px;
+  background: pink;
+  color: white; 
+}
